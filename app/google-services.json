@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "241200788977",
+    "project_id": "tmdb-187eb",
+    "storage_bucket": "tmdb-187eb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:241200788977:android:0042888528d8c772be8050",
+        "android_client_info": {
+          "package_name": "com.themovie.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEeB_1G8L9CVF7scUpiF-_P2-brd89MfM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
