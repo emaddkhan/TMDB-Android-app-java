@@ -3,7 +3,7 @@ name: Android APK Build
 on:
   push:
     branches:
-      - main
+       - classes-projects
 
 jobs:
   build:
